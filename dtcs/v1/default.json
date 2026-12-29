@@ -1,0 +1,9 @@
+{
+  "codes": [
+    {"code": "P2096", "name": "Bank 1 oxygen sensor aging above limit", "group": "oxygenSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P2097", "name": "Bank 1 oxygen sensor aging below limit", "group": "oxygenSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P2098", "name": "Bank 2 oxygen sensor aging above limit", "group": "oxygenSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P2099", "name": "Bank 2 oxygen sensor aging below limit", "group": "oxygenSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P2135", "name": "Accelerator pedal sensors don't match", "group": "throttlePedalSensor", "filter": {"from": 2003, "to": 2003}}
+  ]
+}
